@@ -1,0 +1,9 @@
+{
+  "name": "turkish-legal-skills",
+  "version": "0.1.0",
+  "description": "Serbest çalışanlar ve girişimler için yedi Türkçe hukuk becerisi.",
+  "author": {
+    "name": "btnrv"
+  },
+  "license": "MIT"
+}

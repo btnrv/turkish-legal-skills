@@ -1,0 +1,3 @@
+interface:
+  display_name: "Şirket Kuruluşu"
+  short_description: "Kuruluş türü, sermaye, sorumluluk ve ticaret sicili"

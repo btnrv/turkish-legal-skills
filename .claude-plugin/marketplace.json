@@ -1,0 +1,14 @@
+{
+  "name": "btnrv-turkish-legal-skills",
+  "description": "Serbest çalışanlar ve girişimler için Türkçe hukuk becerileri.",
+  "owner": {
+    "name": "btnrv"
+  },
+  "plugins": [
+    {
+      "name": "turkish-legal-skills",
+      "source": "./",
+      "description": "Serbest çalışanlar ve girişimler için yedi Türkçe hukuk becerisi."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# KVKK için resmî kaynaklar
+
+İlgili maddenin yürürlükteki metnini kontrol et. Kurulun daha yeni bir kararı, rehberi veya duyurusu varsa tarih ve kapsamı karşılaştır. [6698 sayılı Kanun](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6698.pdf) · [Kurul kararları](https://www.kvkk.gov.tr/Icerik/5419/kurul-kararlari)
+
+| Konu | Hüküm ve kaynak |
+| --- | --- |
+| İşleme ve aydınlatma | Kanun m. 4–6 ve 10. Her amaç için uygun işleme şartını belirle. Aydınlatmayı veri toplama anında sun. Açık rıza gerekiyorsa rıza işlemini ayrı tut. [Aydınlatma Tebliği, m. 4–5](https://www.kvkk.gov.tr/Icerik/4132/aydinlatma-yukumlulugunun-yerine-getirilmesinde-uyulacak-usul-ve-esaslar-hakkinda-teblig) · [Aydınlatma Rehberi](https://www.kvkk.gov.tr/Icerik/5395/Aydinlatma-Yukumlulugunun-Yerine-Getirilmesi-Rehberi-Kurum-Internet-Sayfasinda-Yayinlanmistir-) · [2026/347 sayılı İlke Kararı](https://www.resmigazete.gov.tr/eskiler/2026/03/20260324-3.pdf) |
+| Çerezler | Çerezin amacını, gerekliliğini, taraflarını ve süresini incele. Açık rızaya dayanan çerezi kullanıcı önceden ve etkin biçimde seçerse çalıştır. Üçüncü tarafın yurt dışı erişimini de kontrol et. [Çerez Uygulamaları Rehberi](https://www.kvkk.gov.tr/Icerik/7353/Cerez-Uygulamalari-Hakkinda-Rehber) |
+| Aktarım | Yurt içi için m. 8, yurt dışı için yürürlükteki m. 9. Veri merkezi, destek erişimi, alt işleyenler ve sonraki aktarımları araştır. İşleme şartıyla birlikte yeterlilik kararını veya uygun güvenceleri incele. Arızi istisnaları yalnız arızi aktarımlar için değerlendir. Standart sözleşme seçilirse imzaların tamamlanmasından itibaren beş iş günü içinde Kuruma bildirim gerekir. [Aktarım Rehberi](https://www.kvkk.gov.tr/Icerik/8143/Kisisel-Verilerin-Yurt-Disina-Aktarilmasi-Rehberi) · [Aktarım Yönetmeliği](https://www.resmigazete.gov.tr/eskiler/2024/07/20240710-2.htm) · [Bildirim Modülü](https://www.kvkk.gov.tr/Icerik/8043/Standart-Sozlesme-Bildirim-Modulu-Hakkinda-Kamuoyu-Duyurusu) |
+| Haklar ve başvuru | Kanun m. 11 ve 13–14. Başvuru kanallarını, cevap ve şikâyet sürelerini kontrol et. 13. maddeye göre cevap kural olarak ücretsizdir. İşlem ayrıca maliyet gerektirirse Kurulun tarifesindeki ücret alınabilir. [Kurul kararı 2019/333, başvuru usulü](https://www.kvkk.gov.tr/Icerik/6761/2019-333) · [Cevap bildirim usulü](https://www.kvkk.gov.tr/Icerik/9024/ilgili-kisilerin-basvurularina-verilecek-cevabin-bildirim-usulune-iliskin-kamuoyu-duyurusu) |
+| Saklama ve imha | Kanun m. 4 ve 7. Amaç ve diğer mevzuattaki zorunlu saklama sürelerini kontrol et. İşleme şartlarının tamamı ortadan kalktığında uygulanacak yöntemi ve süreyi doğrula. [Silme, Yok Etme veya Anonim Hâle Getirme Yönetmeliği](https://www.kvkk.gov.tr/Icerik/5441/KISISEL-VERILERIN-SILINMESI-YOK-EDILMESI-VEYA-ANONIM-HALE-GETIRILMESI-HAKKINDA-YONETMELIK) |
+| Veri ihlali | Kanun m. 12/5. Başkaları kişisel verileri kanuni olmayan yollarla elde etmişse veri sorumlusu, ihlali öğrenmesinden sonra gecikmeksizin ve en geç 72 saatte Kurula bildirir. Etkilenen kişilere, kimlikleri belirlenince, makul olan en kısa sürede bildirim yapar. Bilgiler eksikse ilk bildirimi eldeki bilgilerle yapar ve eksikleri gecikmeden tamamlar. [Kurul kararı 2019/10](https://www.kvkk.gov.tr/Icerik/5362/Veri-Ihlali-Bildirimi) · [Sağlık Bakanlığındaki karar metni](https://kisiselveri.saglik.gov.tr/EN-56098/decision-dated-24012019-and-no-201910-personal-data-breach-notification.html) |
+| VERBİS | Kanun m. 16. Veri sorumlusu sıfatını, fiilî ana faaliyeti, defter tutma esasını ve yıllık çalışan sayısını kontrol et. 2025/1572 sayılı kararda ana faaliyet özel nitelikli veri işleme ise 10 çalışan ve 10 milyon TL, diğer durumda 50 çalışan ve 100 milyon TL sınırları yer alır. İstisna için ilgili sınırların altında kalmak gerekir. Bilanço esasına göre defter tutmayanlar için uygulama duyurusunda yalnız çalışan kıstası yer alır. Cirodan bilanço toplamı çıkarma. Kayıt istisnası diğer KVKK yükümlülüklerini kaldırmaz. [Kurul kararı 2025/1572](https://www.resmigazete.gov.tr/eskiler/2025/10/20251001-4.pdf) · [2025/1572 sayılı kararın uygulama esasları](https://www.kvkk.gov.tr/Icerik/8577/kisisel-verileri-koruma-kurulunun-04-09-2025-tarihli-ve-2025-1572-sayili-kararinin-uygulama-esaslarina-iliskin-kamuoyu-duyurusu) |
+
+## Aydınlatma metni hazırlama
+
+Metni ilgili kişinin yaptığı işleme göre yaz. Veri sorumlusunu, amacı, toplama yöntemini, hukuki sebebi, alıcı gruplarını ve aktarım amaçlarını açıkça belirt. Kanun’un 11. maddesindeki haklara ve geçerli başvuru yoluna yer ver. Alıcı grubunu, hizmetin işleviyle tanımla. Okurun kararını etkileyen bilgileri kısa başlıklarda ver. Çerez adı, amacı, süresi ve tarafı gibi ayrıntıları kolayca açılabilen bir bölümde sun. [Aydınlatma Tebliği, m. 4–5](https://www.kvkk.gov.tr/Icerik/4132/aydinlatma-yukumlulugunun-yerine-getirilmesinde-uyulacak-usul-ve-esaslar-hakkinda-teblig) · [Kurum rehberi, Mart 2025, s. 19–25 ve 37–49](https://kvkk.gov.tr/SharedFolderServer/CMSFiles/a569a068-c079-4189-b134-f57bc727af7d.pdf) · [Kurum çerez rehberi, s. 36 ve Ek 2](https://kvkk.gov.tr/SharedFolderServer/CMSFiles/fb193dbb-b159-4221-8a7b-3addc083d33f.pdf)
+
+Kurumun özlük dosyası örneğinde veri gruplarının hukuki sebeplerle nasıl eşleştirildiğini ve başvuru adresinin nasıl sunulduğunu incele. Ticari site örneklerinde başlıklara, alıcı gruplarına ve çerez bilgisine erişime bak. Amaçları, veri türlerini ve hukuki sebepleri her faaliyet için yeniden doğrula. [Kurumun çalışan özlük dosyası aydınlatma metni](https://kvkk.gov.tr/SharedFolderServer/CMSFiles/c26c74f4-a38f-417a-a097-93e21b5d91b5.pdf) · [Hepsiburada Kullanıcı Deneyim Kulübü aydınlatma metni](https://images.hepsiburada.net/assets/gif/hepsiburada/kullanici_deneyim_kulubu_kvkk.pdf) · [Trendyol kişisel verilerin korunması sayfası](https://www.trendyol.com/protection-of-personal-data)
+
+## İletişim formu için örnek
+
+Kanun m. 10 kapsamındaki beş satırı, eldeki bilgilerle doldur. Kullanıcı belirtmediyse alıcıları, aktarım amacını ve hukuki sebebi yer tutucu olarak bırak. Olası işleme şartlarını ve bunların koşullarını metnin dışında açıkla.
+
+> **Veri sorumlusu** [Ad soyad veya unvan] ve [varsa temsilcinin kimliği].
+>
+> **İşleme amacı** Formda paylaştığınız verileri [işleme amacı] için kullanıyorum.
+>
+> **Aktarım** [Alıcı veya alıcı grubu ve her alıcıya aktarım amacı. Aktarım yoksa bu bilgiyi doğruladıktan sonra yazın.]
+>
+> **Toplama yöntemi ve hukuki sebep** Verilerinizi internet sitemdeki iletişim formu üzerinden elektronik ortamda [Kanun’un 5. veya 6. maddesindeki geçerli işleme şartı ve bent] uyarınca topluyorum.
+>
+> **Haklarınız** Kanun’un 11. maddesindeki haklarınız için [geçerli başvuru kanalı ve adresi] üzerinden bana ulaşabilirsiniz.

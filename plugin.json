@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "turkish-legal-skills",
+  "version": "0.1.0",
+  "description": "Serbest çalışanlar ve girişimler için yedi Türkçe hukuk becerisi.",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Türkçe hukuk becerileri"
+      }
+    }
+  }
+}
